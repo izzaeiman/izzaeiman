@@ -107,7 +107,7 @@
   
   <!-- Main Name Title -->
   <text x="80" y="150" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="62" fill="url(#text-gradient)" font-weight="900" letter-spacing="-1.5" filter="url(#glow)">
-    A R S L A N
+    I Z Z A   E I M A N
   </text>
 
   <!-- Subtitle -->
@@ -117,7 +117,7 @@
 
   <!-- Small Bio / Focus -->
   <text x="80" y="235" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="15" fill="#94a3b8" font-weight="400" letter-spacing="0.5">
-    ⚡ Passionate about learning and building highly impactful digital experiences.
+    ⚡ Constantly learning. Consistently building.
   </text>
 
   <!-- Floating particles / Sparkles -->

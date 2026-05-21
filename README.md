@@ -1,84 +1,70 @@
-# 🌌 GitHub Profile Portfolio
-
-<!-- 
-💡 QUICK START GUIDE:
-1. Commit the "header.svg" file to your GitHub profile repository (e.g. yourusername/yourusername).
-2. Open this README.md and replace all "izzaeiman" with your actual GitHub username.
-3. Replace social links and project details with your own personal links!
--->
-
 <p align="center">
   <!-- Dynamic Custom Header Banner -->
-  <img src="./header.svg" width="100%" alt="Developer Portfolio Header Banner" />
+  <img src="./header.svg" width="100%" alt="Izza Eiman Banner" />
 </p>
 
 <p align="center">
   <!-- Animated Typing Widget -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F2FE&background=0D111700&center=true&vCenter=true&width=500&lines=CS+Student+%40+COMSATS;Passionate+Developer+%26+Learner;Building+Impactful+Technology;Exploring+Modern+Tech+Stacks" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F2FE&background=0D111700&center=true&vCenter=true&width=600&lines=Constantly+learning.+Consistently+building.;AI+%26+Computer+Vision+Explorer;Flutter+%26+Mobile+App+Developer;Crafting+Modern+Web+Experiences" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <strong>CS Student passionate about learning and building impactful technology. ✨</strong>
-</p>
-
-<p align="center">
-  <!-- Profile Views Counter Badge -->
-  <img src="https://komarev.com/normal-badge/?username=izzaeiman&color=7f00ff&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+  <strong>CS Student @ COMSATS • Software Developer</strong><br/>
+  <em>A computer science student focused on engineered problem-solving, building high-performance systems, and translating complex concepts into clean, functional code.</em>
 </p>
 
 ---
 
-### 🤝 Connect With Me
+## 🌌 About Me
+
+I am a Computer Science student at COMSATS with a strong foundation in software engineering and a deep curiosity for modern architectures. My technical focus lies at the intersection of intelligence and utility—primarily exploring **AI & Computer Vision** pipelines and building highly responsive, cross-platform applications with **Flutter**.
+
+I believe in clean architectures, strict database design, and creating systems that are highly optimized and visually precise. Whether designing modular desktop frameworks or building integrated full-stack platforms, my goal is to consistently deliver clean, production-ready solutions.
+
+---
+
+## 🛠️ Tech Stack
 
 <p align="center">
-  <a href="https://linkedin.com/in/izzaeiman" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/izzaeiman" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://github.com/izzaeiman" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
+  <strong>💻 Languages &amp; Core:</strong><br/>
+  <img src="https://img.shields.io/badge/C++-18181b?style=flat-square&logo=c%2B%2B&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Dart-18181b?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" />
+</p>
+
+<p align="center">
+  <strong>🚀 Frameworks &amp; GUIs:</strong><br/>
+  <img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Laravel-18181b?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" />
+  <img src="https://img.shields.io/badge/Bootstrap-18181b?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Qt-18181b?style=flat-square&logo=qt&logoColor=41CD52" alt="Qt" />
+</p>
+
+<p align="center">
+  <strong>🗄️ Databases &amp; Infrastructure:</strong><br/>
+  <img src="https://img.shields.io/badge/Firebase-18181b?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Supabase-18181b?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
+  <img src="https://img.shields.io/badge/SQLite-18181b?style=flat-square&logo=sqlite&logoColor=07405E" alt="SQLite" />
 </p>
 
 ---
 
-### 🛠️ Tech Stack & Skills
+## ⚡ Current Status
 
-<p align="center">
-  <strong>💻 Programming Languages</strong><br/>
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-</p>
-
-<p align="center">
-  <strong>🚀 Frameworks &amp; Libraries</strong><br/>
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="Qt" />
-</p>
-
-<p align="center">
-  <strong>🗄️ Databases &amp; Cloud Backends</strong><br/>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
-</p>
+*   🚀 **Current Focus**: Architecting highly optimized computer vision feature extraction pipelines and scalable mobile products.
+*   📚 **Currently Learning**: Deep learning network structures, edge-device model optimization, and reactive stream architectures.
+*   🤝 **Collaboration Interests**: High-performance open-source libraries, computer vision toolkits, and reactive system frameworks.
+*   💬 **Ask me about**: Cross-platform application life cycles, Qt native desktop configurations, and database relations.
+*   📬 **Get in touch**: Open a GitHub issue or email me directly at [izzaeiman0@gmail.com](mailto:izzaeiman0@gmail.com).
 
 ---
 
-### 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
   <!-- Main Stats Card -->
@@ -99,80 +85,6 @@
   </a>
 </p>
 
----
-
-### 🚀 Featured Projects
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <div align="left">
-        <h3>🌌 CosmicEngine</h3>
-        <p>A high-performance C++ game engine featuring a custom vector rendering pipeline and modular entity-component system.</p>
-        <p>
-          <img src="https://img.shields.io/badge/C%2B%2B-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white" alt="C++ Badge" />
-          <img src="https://img.shields.io/badge/Qt-%2341CD52.svg?style=flat-square&logo=qt&logoColor=white" alt="Qt Badge" />
-        </p>
-        <p>
-          <a href="https://github.com/izzaeiman/CosmicEngine">📂 <b>Source Code</b></a> &nbsp;|&nbsp; 
-          <a href="#">🌐 <b>Visual Walkthrough</b></a>
-        </p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <div align="left">
-        <h3>📱 Aura Health</h3>
-        <p>A cross-platform Flutter application with a Laravel API backend for tracking wellness metrics and managing schedules.</p>
-        <p>
-          <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=flat-square&logo=flutter&logoColor=white" alt="Flutter Badge" />
-          <img src="https://img.shields.io/badge/Laravel-%23FF2D20.svg?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Badge" />
-          <img src="https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=flat-square&logo=supabase&logoColor=white" alt="Supabase Badge" />
-        </p>
-        <p>
-          <a href="https://github.com/izzaeiman/AuraHealth">📂 <b>Source Code</b></a> &nbsp;|&nbsp; 
-          <a href="#">🌐 <b>Documentation</b></a>
-        </p>
-      </div>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <div align="left">
-        <h3>📊 Smart Finance</h3>
-        <p>A lightweight, privacy-focused desktop application written in Python and Qt to manage budgets and monitor portfolios.</p>
-        <p>
-          <img src="https://img.shields.io/badge/Python-%233776AB.svg?style=flat-square&logo=python&logoColor=white" alt="Python Badge" />
-          <img src="https://img.shields.io/badge/Qt-%2341CD52.svg?style=flat-square&logo=qt&logoColor=white" alt="Qt Badge" />
-          <img src="https://img.shields.io/badge/SQLite-%2307405E.svg?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite Badge" />
-        </p>
-        <p>
-          <a href="https://github.com/izzaeiman/SmartFinance">📂 <b>Source Code</b></a> &nbsp;|&nbsp; 
-          <a href="#">🌐 <b>Live Demo</b></a>
-        </p>
-      </div>
-    </td>
-    <td width="50%" valign="top">
-      <div align="left">
-        <h3>⚡ Developer Portal</h3>
-        <p>A minimalist personal website built with HTML5, CSS3, and JavaScript featuring beautiful glassmorphism and animations.</p>
-        <p>
-          <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white" alt="HTML5 Badge" />
-          <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white" alt="CSS3 Badge" />
-          <img src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript Badge" />
-        </p>
-        <p>
-          <a href="https://github.com/izzaeiman/DeveloperPortal">📂 <b>Source Code</b></a> &nbsp;|&nbsp; 
-          <a href="#">🌐 <b>View Site</b></a>
-        </p>
-      </div>
-    </td>
-  </tr>
-</table>
-
----
-
-### 📈 Activity & Contribution
-
 <p align="center">
   <!-- Dynamic Contribution Activity Graph SVG -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=izzaeiman&theme=tokyo-night&bg_color=0d1117&hide_border=true&color=00f2fe&line=7f00ff&point=ec4899&area=true" width="100%" alt="Contribution Graph" />
@@ -180,13 +92,28 @@
 
 ---
 
-> [!TIP]
-> ### 💡 Developer Philosophy
-> *"The best way to predict the future is to invent it. Quality is not an act, it is a habit."*  
-> Keep learning, keep building, and stay curious!
+## 🤝 Connect With Me
+
+<p align="center">
+  <a href="https://github.com/izzaeiman" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/izza-eiman-52a60428b/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=0077B5" alt="LinkedIn" />
+  </a>
+  <a href="https://www.instagram.com/izza__asif/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-18181b?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  </a>
+  <a href="https://medium.com/@izzaeiman0" target="_blank">
+    <img src="https://img.shields.io/badge/Medium-18181b?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
+  </a>
+  <a href="mailto:izzaeiman0@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-18181b?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Gmail" />
+  </a>
+</p>
 
 ---
 
 <p align="center">
-  Developed with 💜 by <b>Arslan</b> | © 2026. All rights reserved.
+  Developed with 💜 by <b>Izza Eiman</b> | © 2026. All rights reserved.
 </p>
