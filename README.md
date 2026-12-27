@@ -1,119 +1,71 @@
-<p align="center">
-  <!-- Dynamic Custom Header Banner -->
-  <img src="./header.svg" width="100%" alt="Izza Eiman Banner" />
-</p>
+<img src="./header.svg" width="100%" alt="Izza Eiman. I build AI apps that show their working.">
 
-<p align="center">
-  <!-- Animated Typing Widget -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F2FE&background=0D111700&center=true&vCenter=true&width=600&lines=Constantly+learning.+Consistently+building.;AI+%26+Computer+Vision+Explorer;Flutter+%26+Mobile+App+Developer;Crafting+Modern+Web+Experiences" alt="Typing SVG" />
-  </a>
-</p>
+I'm a computer science student at COMSATS University Islamabad. I build AI products from end to end: the data, the model, the API and the app people use. The two newest ones explain their answers, so you can check them.
 
-<p align="center">
-  <strong>CS Student @ COMSATS • Software Developer</strong><br/>
-  <em>A computer science student focused on engineered problem-solving, building high-performance systems, and translating complex concepts into clean, functional code.</em>
-</p>
+I've interned at **10Pearls** (.NET full-stack) and at **SINES, NUST** (web development). I graduate in 2027 and I'm open to AI and software engineering roles.
 
----
+**[LinkedIn](https://www.linkedin.com/in/izza-eiman-52a60428b/)** &nbsp;|&nbsp; **[Email](mailto:izzaeiman0@gmail.com)** &nbsp;|&nbsp; **[Medium](https://medium.com/@izzaeiman0)** &nbsp;|&nbsp; **[Instagram](https://www.instagram.com/izza__asif/)**
 
-## 🌌 About Me
+## Featured projects
 
-I am a Computer Science student at COMSATS with a strong foundation in software engineering and a deep curiosity for modern architectures. My technical focus lies at the intersection of intelligence and utility—primarily exploring **AI & Computer Vision** pipelines and building highly responsive, cross-platform applications with **Flutter**.
+### [Bhao](https://github.com/izzaeiman/bhao): what is a home in Islamabad worth, and why?
 
-I believe in clean architectures, strict database design, and creating systems that are highly optimized and visually precise. Whether designing modular desktop frameworks or building integrated full-stack platforms, my goal is to consistently deliver clean, production-ready solutions.
+<a href="https://github.com/izzaeiman/bhao"><img src="./assets/bhao.gif" width="100%" alt="A crane builds a house in F-11 while its price climbs, one reason at a time, to 3.91 crore"></a>
 
----
+Describe a home and watch it get built while the price adds up, one reason at a time.
 
-## 🛠️ Tech Stack
+- **24% lower average error** than the usual price-per-marla method (65 lakh against 86 lakh), tested on 2,564 listings newer than the training data
+- Trained on 11,229 real Zameen.com listings from 2018 and 2019, with reposts removed so the score is fair
+- Every estimate is split into rupee amounts that add up exactly to the price
+- The 3D scene is drawn in Flutter, with no game engine
 
-<p align="center">
-  <strong>💻 Languages &amp; Core:</strong><br/>
-  <img src="https://img.shields.io/badge/C++-18181b?style=flat-square&logo=c%2B%2B&logoColor=00599C" alt="C++" />
-  <img src="https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-18181b?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-18181b?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Dart-18181b?style=flat-square&logo=dart&logoColor=0175C2" alt="Dart" />
-</p>
+`Python` `XGBoost` `SHAP` `FastAPI` `Flutter` `Docker` `GitHub Actions`
 
-<p align="center">
-  <strong>🚀 Frameworks &amp; GUIs:</strong><br/>
-  <img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square&logo=flutter&logoColor=02569B" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Laravel-18181b?style=flat-square&logo=laravel&logoColor=FF2D20" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Bootstrap-18181b?style=flat-square&logo=bootstrap&logoColor=7952B3" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Qt-18181b?style=flat-square&logo=qt&logoColor=41CD52" alt="Qt" />
-</p>
+### [Hashia](https://github.com/izzaeiman/hashia): ask your documents in Urdu or English
 
-<p align="center">
-  <strong>🗄️ Databases &amp; Infrastructure:</strong><br/>
-  <img src="https://img.shields.io/badge/Firebase-18181b?style=flat-square&logo=firebase&logoColor=FFCA28" alt="Firebase" />
-  <img src="https://img.shields.io/badge/Supabase-18181b?style=flat-square&logo=supabase&logoColor=3ECF8E" alt="Supabase" />
-  <img src="https://img.shields.io/badge/SQLite-18181b?style=flat-square&logo=sqlite&logoColor=07405E" alt="SQLite" />
-</p>
+<a href="https://github.com/izzaeiman/hashia"><img src="./assets/hashia.png" width="100%" alt="A question in English and one in Urdu, each answered with the page it came from"></a>
 
----
+<sub>Shown in offline mode on sample documents, where answers are quoted straight from the page.</sub>
 
-## ⚡ Current Status
+A document assistant (RAG) that shows the page behind every answer.
 
-*   🚀 **Current Focus**: Architecting highly optimized computer vision feature extraction pipelines and scalable mobile products.
-*   📚 **Currently Learning**: Deep learning network structures, edge-device model optimization, and reactive stream architectures.
-*   🤝 **Collaboration Interests**: High-performance open-source libraries, computer vision toolkits, and reactive system frameworks.
-*   💬 **Ask me about**: Cross-platform application life cycles, Qt native desktop configurations, and database relations.
-*   📬 **Get in touch**: Open a GitHub issue or email me directly at [izzaeiman0@gmail.com](mailto:izzaeiman0@gmail.com).
+- Says so when the answer isn't in your documents, instead of guessing
+- Reads Urdu PDFs with OCR, because the text stored inside them is often scrambled
+- Finds pages by meaning and by exact words, then combines both rankings
+- Comes with its own test questions and scoring script
 
----
+`Python` `FastAPI` `PostgreSQL` `pgvector` `Gemini` `React` `Docker` `GitHub Actions`
 
-## 📊 GitHub Analytics
+### [RELOOP](https://github.com/izzaeiman/reloop-marketplace): buy, borrow or exchange student gear
 
-<p align="center">
-  <!-- Main Stats Card -->
-  <a href="https://github.com/izzaeiman">
-    <img src="https://github-readme-stats.vercel.app/api?username=izzaeiman&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&text_color=c9d1d9&icon_color=7f00ff" alt="GitHub Stats" />
-  </a>
-</p>
+<a href="https://reloopstore.wpcomstaging.com"><img src="./assets/reloop-home.jpg" width="49%" alt="RELOOP homepage with the headline Buy Less. Experience More."></a> <a href="https://reloopstore.wpcomstaging.com/shop/"><img src="./assets/reloop-shop.jpg" width="49%" alt="RELOOP shop page with filters for access type and price"></a>
 
-<p align="center">
-  <!-- Top Languages Card -->
-  <a href="https://github.com/izzaeiman">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=izzaeiman&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f2fe&text_color=c9d1d9&icon_color=7f00ff" alt="Top Languages" />
-  </a>
-  &nbsp;&nbsp;
-  <!-- Contribution Streak Card -->
-  <a href="https://github.com/izzaeiman">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=izzaeiman&theme=tokyonight&hide_border=true&background=0d1117&ring=00f2fe&fire=ec4899&stroke=0d1117&currStreakNum=7f00ff" alt="GitHub Streak" />
-  </a>
-</p>
+A WordPress marketplace for students in Islamabad and Rawalpindi. **[Visit the store](https://reloopstore.wpcomstaging.com)**
 
-<p align="center">
-  <!-- Dynamic Contribution Activity Graph SVG -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=izzaeiman&theme=tokyo-night&bg_color=0d1117&hide_border=true&color=00f2fe&line=7f00ff&point=ec4899&area=true" width="100%" alt="Contribution Graph" />
-</p>
+- Custom WordPress theme, written in PHP on top of WooCommerce
+- Adds what WooCommerce doesn't have: borrowing by the day with a refundable deposit, and exchange offers
+- 54 products in 7 categories, with filters for access type, price and condition
 
----
+`WordPress` `WooCommerce` `PHP` `JavaScript` `CSS`
 
-## 🤝 Connect With Me
+## More projects
 
-<p align="center">
-  <a href="https://github.com/izzaeiman" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-18181b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/izza-eiman-52a60428b/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-18181b?style=for-the-badge&logo=linkedin&logoColor=0077B5" alt="LinkedIn" />
-  </a>
-  <a href="https://www.instagram.com/izza__asif/" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-18181b?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
-  </a>
-  <a href="https://medium.com/@izzaeiman0" target="_blank">
-    <img src="https://img.shields.io/badge/Medium-18181b?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" />
-  </a>
-  <a href="mailto:izzaeiman0@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-18181b?style=for-the-badge&logo=gmail&logoColor=D14836" alt="Gmail" />
-  </a>
-</p>
+- **[Task Management Tool](https://github.com/izzaeiman/cohort-9-dotnet-10667-izza/tree/develop):** team task tracker with admin and member roles, from my 10Pearls internship.<br>`ASP.NET Core` `React` `TypeScript` `SQL Server`
+- **[Classroom Object Detection](https://github.com/izzaeiman/Smart-Real-Time-Object-Detection---classroom):** spots people, laptops, books and more on a live camera, with a dashboard.<br>`YOLOv8` `OpenCV` `Streamlit`
+- **[Face Mask Detection](https://github.com/izzaeiman/Face-Mask-Occlusion-Detection-System-):** checks for a mask in live video and warns when a hand covers the face.<br>`TensorFlow` `MobileNetV2` `OpenCV`
+- **[CRS Portal](https://github.com/izzaeiman/crs-portal):** course registration site hardened against six security problems, one commit each.<br>`Next.js` `zod`
+- **[Habit](https://github.com/izzaeiman/Habit):** habit tracker with step counting and cloud sync that roasts you into finishing your tasks.<br>`Flutter` `Firebase` `Supabase`
+- **[Overdrive](https://github.com/izzaeiman/OverdriveCustoms---Reimagined-by-Her):** clothing store for car fans, with an admin dashboard.<br>`PHP` `MySQL`
 
----
+## Experience
 
-<p align="center">
-  Developed with 💜 by <b>Izza Eiman</b> | © 2026. All rights reserved.
-</p>
+- **.NET Full-Stack Intern, 10Pearls:** built the task management tool above, with JWT sign-in, role-based access and more than 200 unit tests.
+- **Web Development Intern, SINES, NUST:** built and launched a women's fashion store on WordPress and WooCommerce, including the catalogue, payments, hosting and SEO.
+
+## What I work with
+
+- **AI and data:** Python, XGBoost, TensorFlow, OpenCV, YOLOv8, RAG, pgvector, pandas
+- **Apps and web:** Flutter, React, TypeScript, JavaScript, WordPress, WooCommerce
+- **Backend:** FastAPI, ASP.NET Core, Laravel, PHP
+- **Databases:** PostgreSQL, SQL Server, MySQL, Firebase, Supabase
+- **Tools:** Docker, GitHub Actions, Git
