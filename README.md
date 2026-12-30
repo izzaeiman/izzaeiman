@@ -1,6 +1,6 @@
 <img src="./header.svg" width="100%" alt="Izza Eiman. I build AI apps that show their working.">
 
-I'm a computer science student at COMSATS University Islamabad. I build AI products from end to end: the data, the model, the API and the app people use. The two newest ones explain their answers, so you can check them.
+I'm a computer science student at COMSATS University Islamabad. I build AI products from end to end: the data, the model, the API and the app people use. Bhao and Hashia explain their answers, so you can check them.
 
 I've interned at **10Pearls** (.NET full-stack) and at **SINES, NUST** (web development). I graduate in 2027 and I'm open to AI and software engineering roles.
 
@@ -36,17 +36,18 @@ A document assistant (RAG) that shows the page behind every answer.
 
 `Python` `FastAPI` `PostgreSQL` `pgvector` `Gemini` `React` `Docker` `GitHub Actions`
 
-### [RELOOP](https://github.com/izzaeiman/reloop-marketplace): buy, borrow or exchange student gear
+### [Raakh راکھ](https://github.com/izzaeiman/raakh): write the letter you'll never send, then let it go
 
-<a href="https://reloopstore.wpcomstaging.com"><img src="./assets/reloop-home.jpg" width="49%" alt="RELOOP homepage with the headline Buy Less. Experience More."></a> <a href="https://reloopstore.wpcomstaging.com/shop/"><img src="./assets/reloop-shop.jpg" width="49%" alt="RELOOP shop page with filters for access type and price"></a>
+<a href="https://github.com/izzaeiman/raakh"><img src="./assets/raakh.jpg" width="100%" alt="Raakh's opening scene: an old letter with burnt edges, a candle and a cassette recorder on a dark wooden table"></a>
 
-A WordPress marketplace for students in Islamabad and Rawalpindi. **[Visit the store](https://reloopstore.wpcomstaging.com)**
+An interactive story that scrolls from a burning letter at night to a quiet sunset. *Raakh* is Urdu for ashes.
 
-- Custom WordPress theme, written in PHP on top of WooCommerce
-- Adds what WooCommerce doesn't have: borrowing by the day with a refundable deposit, and exchange offers
-- 54 products in 7 categories, with filters for access type, price and condition
+- Burn the letter, fold it into a paper plane, float it out to sea, or keep it in a drawer
+- The fire and sky are drawn live with WebGL, so the words you wrote are what burns
+- Letters stay in the browser, with no accounts and no tracking
+- Write in English or Urdu, with a calm mode for people who prefer less motion
 
-`WordPress` `WooCommerce` `PHP` `JavaScript` `CSS`
+`Next.js` `React` `TypeScript` `WebGL` `GSAP` `Tailwind CSS`
 
 ## More projects
 
